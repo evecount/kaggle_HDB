@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# Data
+data/*.csv
+data/*.zip
+*.csv
+!data/grab_grid_times_v2.csv
+
+# Models & Results
+*.joblib
+*.pkl
+*.npy
+catboost_info/
+submission_*.csv
+v15_*.csv
+v16_*.csv
+baseline_*.csv
+
+# OS
+.DS_Store
+Thumbs.db
